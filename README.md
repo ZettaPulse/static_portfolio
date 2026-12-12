@@ -10,8 +10,8 @@ cloud, and AI engineering experience and the ZettaPulse contributors.
 - Personal introduction and career highlights
 - Backend, cloud, DevOps, and AI services
 - Three experience-based case studies and an illustrative architecture flow
-- Technical skills and resume-listed certifications
-- Contributor profiles, GitHub and LinkedIn links, and email contact
+- Technical skills, resume-listed certifications, and training focus areas
+- Contributor profiles, LinkedIn links, and project inquiry contact
 - Responsive layout, animated details, and reduced-motion support
 
 ## Run locally

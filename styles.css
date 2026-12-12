@@ -193,8 +193,7 @@ button { font: inherit; }
 .person-info { display: flex; align-items: center; justify-content: space-between; }
 .person-info h3 { margin: 0 0 5px; font: 500 22px var(--display); letter-spacing: -0.5px; }
 .person-info p { margin: 0; color: #9da8a4; font-size: 11px; }
-.person-info > a, .person-mark { display: grid; width: 32px; height: 32px; place-items: center; border: 1px solid var(--border); color: var(--lime); }
-.person-mark { color: var(--mint); font-size: 16px; }
+.person-info > a { display: grid; width: 32px; height: 32px; place-items: center; border: 1px solid var(--border); color: var(--lime); }
 .person-bio { min-height: 42px; margin: 17px 0 0; color: #9ba5a1; font-size: 12px; line-height: 1.75; }
 .person-tags { margin-top: 17px; }
 .people-note { margin: 27px 0 0; color: #818d88; text-align: center; font: 10px var(--mono); letter-spacing: 0.5px; }
@@ -368,22 +367,26 @@ button { font: inherit; }
 .credentials-intro .eyebrow { margin-bottom: 20px; }
 .credentials-intro h2, .proof-card h2 { margin: 0; font: 500 34px/1.1 var(--display); letter-spacing: -1.5px; }
 .credentials-intro > p:last-child { max-width: 270px; margin: 14px 0 0; color: #929d98; font-size: 11px; line-height: 1.7; }
+.credentials-details { min-width: 0; }
 .cert-list { margin: 0; padding: 0; list-style: none; }
 .cert-list li { display: flex; justify-content: space-between; gap: 15px; padding: 10px 0; border-bottom: 1px solid var(--border); color: #d6dfd9; font-size: 10px; }
 .cert-list li:first-child { border-top: 1px solid var(--border); }
 .cert-list li b { color: #8d9993; font-size: 9px; font-weight: 400; text-align: right; }
+.training-focus { margin-top: 24px; }
+.training-focus h3 { margin: 0 0 12px; color: #d6dfd9; font: 500 13px var(--display); }
+.training-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.training-grid article { padding: 12px; border: 1px solid var(--border); background: rgba(255,255,255,0.015); }
+.training-grid h4 { margin: 0 0 6px; color: var(--lime); font: 500 10px var(--display); }
+.training-grid p { margin: 0; color: #929d98; font-size: 9px; line-height: 1.65; }
 .proof { padding-top: 60px; }
-.proof-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-.proof-card { position: relative; min-height: 315px; padding: 28px; overflow: hidden; border: 1px solid var(--border); background: linear-gradient(145deg, rgba(255,255,255,0.025), rgba(255,255,255,0.004)); }
+.proof-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+.proof-card { position: relative; min-height: 250px; padding: 34px; overflow: hidden; border: 1px solid var(--border); background: linear-gradient(145deg, rgba(255,255,255,0.025), rgba(255,255,255,0.004)); }
 .proof-card .eyebrow { margin-bottom: 23px; }
 .proof-card h2 { position: relative; z-index: 1; font-size: 32px; }
 .proof-card > p:not(.eyebrow) { position: relative; z-index: 1; max-width: 390px; margin: 16px 0 0; color: #9ba6a1; font-size: 11px; line-height: 1.8; }
-.proof-card .publishing-note { color: #77847e !important; font-size: 9px !important; }
-.quote-mark { position: absolute; top: 35px; right: 27px; color: rgba(184,255,118,0.18); font: 140px/1 Georgia, serif; }
-.proof-note { display: inline-block; margin-top: 20px; color: var(--lime); font: 8px var(--mono); letter-spacing: 0.8px; }
-.github-mark { display: grid; width: 42px; height: 42px; margin-bottom: 21px; place-items: center; border: 1px solid rgba(184,255,118,0.26); color: var(--lime); font: 13px var(--mono); }
-.button-outline { margin-top: 19px; border: 1px solid rgba(184,255,118,0.35); color: var(--text); background: transparent; }
-.button-outline:hover { border-color: var(--lime); background: rgba(184,255,118,0.07); }
+.project-cta-card { display: flex; align-items: center; justify-content: space-between; gap: 32px; }
+.project-cta-card > div { max-width: 660px; }
+.project-cta-card .button { flex-shrink: 0; }
 .people { padding-top: 55px; }
 .contact { padding-top: 20px; }
 .contact-links { position: relative; z-index: 1; display: flex; gap: 22px; margin-top: 20px; }
@@ -438,9 +441,9 @@ button { font: inherit; }
   .cert-list li { font-size: 9px; }
   .cert-list li b { max-width: 42%; }
   .proof { padding-top: 35px; }
-  .proof-grid { grid-template-columns: 1fr; }
-  .proof-card { min-height: 280px; padding: 23px 19px; }
+  .proof-card { min-height: 0; padding: 23px 19px; }
   .proof-card h2 { font-size: 30px; }
+  .project-cta-card { align-items: flex-start; flex-direction: column; gap: 24px; }
   .people { padding-top: 35px; }
   .contact-links { flex-wrap: wrap; }
 }
